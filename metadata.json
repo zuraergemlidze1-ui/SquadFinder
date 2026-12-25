@@ -1,0 +1,6 @@
+{
+  "name": "SquadFinder",
+  "description": "იპოვე შენი გუნდი. ითამაშე შენი თამაში. თანამედროვე Gaming და Esports პლატფორმა თანაგუნდელების საპოვნელად თამაშების, გამოცდილების, სტილისა და თავისუფალი დროის მიხედვით.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
